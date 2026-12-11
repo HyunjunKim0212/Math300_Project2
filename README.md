@@ -20,7 +20,7 @@ The implemented PCHIP function is in the PCHIP_Interpolation.ipynb file. This fi
 The implemented Akima and Modified Akima interpolations can be found in the AkimaAndMakimaFinalDraft.ipynb file. This file contains my_akim and my_makima functions and the two test cases to verify both functions with the interpolations from the SciPy library.
 
 ## Project 3 - Poster
-The project 3 poster is submitted through Crowdmark, and the PDF version can be also found in this GitHub repository. Check the Math300_Project3.pdf.
+The project 3 poster is submitted through Crowdmark, and the PDF version can be also found in this GitHub repository. Check the Math300_Project_3.pdf.
 ### Contribution
 Hyunjun: Introduction, Cubic Piecewise Interpolation, PCHIP Method, Pseudocode for PCHIP method, Test result for PCHIP method, Conclusion
 Quentine: Akima Methods, Makima Methods, Pseudocode for Akima methods and Makima Methods, and Test result for Akima methods and Makima Methods
